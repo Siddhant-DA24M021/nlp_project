@@ -1,0 +1,9 @@
+Summary of Best Concept Values:
+------------------------------------------------------------
+Metric     | Best concepts at n=5 | Best concepts at n=10
+------------------------------------------------------------
+Precision  | 1000                 | 1000                
+Recall     | 1000                 | 1000                
+F-score    | 1000                 | 1000                
+MAP        | 1000                 | 1000                
+nDCG       | 1000                 | 1000                
